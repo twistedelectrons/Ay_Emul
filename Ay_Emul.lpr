@@ -75,10 +75,13 @@ begin
 
  if not IPCSendParams then
   begin
-   StartIPC;
-   {$IFDEF Windows}
-   StartDDE;
-   {$ENDIF Windows}
+   if not SeparateInstance then
+    begin
+     StartIPC;
+     {$IFDEF Windows}
+     StartDDE;
+     {$ENDIF Windows}
+    end;
  Application.Scaled:=True;
    Application.Initialize;
    Application.CreateForm(TFrmMain, FrmMain);
