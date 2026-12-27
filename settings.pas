@@ -6,6 +6,8 @@ Author Sergey Vladimirovich Bulba
 (c)1999-2025 S.V.Bulba
 }
 
+// note: 2025 AYMID additions by rio rattenrudel
+
 unit settings;
 
 {$mode objfpc}{$H+}
@@ -72,6 +74,12 @@ var
 
  BeeperMax,Atari_DMAMax:byte;
  BeeperLevel,Atari_DMALevel:integer;
+
+ UseAYMIDHardware:boolean = False;
+ UseAYMIDConsole:boolean = False;
+
+ lastNumberOfBuffers,lastSampleRate,lastBufLen_ms:integer;
+ lastV:Single;
 
 implementation
 

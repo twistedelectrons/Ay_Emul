@@ -1,7 +1,7 @@
 object FrmMixer: TFrmMixer
-  Left = 632
+  Left = 321
   Height = 538
-  Top = 100
+  Top = 126
   Width = 536
   AutoSize = True
   BorderStyle = bsDialog
@@ -12,8 +12,6 @@ object FrmMixer: TFrmMixer
   OnCreate = FormCreate
   OnHide = FormHide
   OnShow = FormShow
-  Position = poScreenCenter
-  LCLVersion = '3.0.0.3'
   object MixerTabSheet: TPageControl
     AnchorSideLeft.Control = Owner
     AnchorSideTop.Control = Owner
@@ -21,9 +19,8 @@ object FrmMixer: TFrmMixer
     Left = 0
     Height = 497
     Top = 0
-    Width = 536
+    Width = 534
     ActivePage = AYEmuSheet
-    Align = alTop
     AutoSize = True
     TabIndex = 0
     TabOrder = 0
@@ -31,7 +28,7 @@ object FrmMixer: TFrmMixer
       AutoSize = True
       Caption = 'AY Emulation'
       ClientHeight = 471
-      ClientWidth = 528
+      ClientWidth = 526
       object GBChAmp: TGroupBox
         AnchorSideLeft.Control = AYEmuSheet
         AnchorSideTop.Control = AYEmuSheet
@@ -214,6 +211,7 @@ object FrmMixer: TFrmMixer
           Caption = 'Preamp'
           Font.Height = -19
           Font.Style = [fsBold]
+          ParentColor = False
           ParentFont = False
         end
         object LAmpBpr: TLabel
@@ -229,6 +227,7 @@ object FrmMixer: TFrmMixer
           Caption = 'Beeper'
           Font.Height = -13
           Font.Style = [fsBold]
+          ParentColor = False
           ParentFont = False
         end
         object LAmpA: TLabel
@@ -242,6 +241,7 @@ object FrmMixer: TFrmMixer
           Caption = 'A'
           Font.Height = -19
           Font.Style = [fsBold]
+          ParentColor = False
           ParentFont = False
         end
         object LAmpB: TLabel
@@ -255,6 +255,7 @@ object FrmMixer: TFrmMixer
           Caption = 'B'
           Font.Height = -19
           Font.Style = [fsBold]
+          ParentColor = False
           ParentFont = False
         end
         object LAmpC: TLabel
@@ -270,6 +271,7 @@ object FrmMixer: TFrmMixer
           Caption = 'C'
           Font.Height = -19
           Font.Style = [fsBold]
+          ParentColor = False
           ParentFont = False
         end
         object LAmpAL: TLabel
@@ -285,6 +287,7 @@ object FrmMixer: TFrmMixer
           Caption = 'Left'
           Font.Height = -13
           Font.Style = [fsBold]
+          ParentColor = False
           ParentFont = False
         end
         object LAmpAR: TLabel
@@ -300,6 +303,7 @@ object FrmMixer: TFrmMixer
           Caption = 'Right'
           Font.Height = -13
           Font.Style = [fsBold]
+          ParentColor = False
           ParentFont = False
         end
         object LAmpBL: TLabel
@@ -315,6 +319,7 @@ object FrmMixer: TFrmMixer
           Caption = 'Left'
           Font.Height = -13
           Font.Style = [fsBold]
+          ParentColor = False
           ParentFont = False
         end
         object LAmpBR: TLabel
@@ -330,6 +335,7 @@ object FrmMixer: TFrmMixer
           Caption = 'Right'
           Font.Height = -13
           Font.Style = [fsBold]
+          ParentColor = False
           ParentFont = False
         end
         object LAmpCL: TLabel
@@ -345,6 +351,7 @@ object FrmMixer: TFrmMixer
           Caption = 'Left'
           Font.Height = -13
           Font.Style = [fsBold]
+          ParentColor = False
           ParentFont = False
         end
         object LAmpCR: TLabel
@@ -360,6 +367,7 @@ object FrmMixer: TFrmMixer
           Caption = 'Right'
           Font.Height = -13
           Font.Style = [fsBold]
+          ParentColor = False
           ParentFont = False
         end
         object TBAmpAL: TTrackBar
@@ -753,6 +761,7 @@ object FrmMixer: TFrmMixer
           Caption = 'DMA-Sound'
           Font.Height = -13
           Font.Style = [fsBold]
+          ParentColor = False
           ParentFont = False
         end
         object TBAmpDMA: TTrackBar
@@ -802,9 +811,11 @@ object FrmMixer: TFrmMixer
           Width = 18
           Alignment = taCenter
           Caption = 'AY!'
+          Color = clBackground
           Font.Color = clRed
           Font.Height = -12
           Font.Style = [fsBold]
+          ParentColor = False
           ParentFont = False
           ParentShowHint = False
           ShowHint = True
@@ -822,9 +833,11 @@ object FrmMixer: TFrmMixer
           Width = 18
           Alignment = taCenter
           Caption = 'TS!'
+          Color = clBackground
           Font.Color = clRed
           Font.Height = -12
           Font.Style = [fsBold]
+          ParentColor = False
           ParentFont = False
           ParentShowHint = False
           ShowHint = True
@@ -842,9 +855,11 @@ object FrmMixer: TFrmMixer
           Width = 28
           Alignment = taCenter
           Caption = 'DMA'
+          Color = clBackground
           Font.Color = clRed
           Font.Height = -12
           Font.Style = [fsBold]
+          ParentColor = False
           ParentFont = False
           ParentShowHint = False
           ShowHint = True
@@ -1204,13 +1219,14 @@ object FrmMixer: TFrmMixer
           AnchorSideTop.Control = EOUTStPerFrm
           AnchorSideTop.Side = asrCenter
           AnchorSideRight.Control = EOUTStPerFrm
-          Left = 42
+          Left = 43
           Height = 13
           Top = 4
-          Width = 89
+          Width = 88
           Anchors = [akTop, akRight]
           BorderSpacing.Left = 4
           Caption = 'TStates per frame'
+          ParentColor = False
         end
         object LOUTIntOffs: TLabel
           AnchorSideTop.Control = EIntOffs
@@ -1223,6 +1239,7 @@ object FrmMixer: TFrmMixer
           Anchors = [akTop, akRight]
           BorderSpacing.Left = 4
           Caption = 'Interrupt offset'
+          ParentColor = False
         end
         object EOUTStPerFrm: TEdit
           AnchorSideLeft.Side = asrBottom
@@ -1740,6 +1757,7 @@ object FrmMixer: TFrmMixer
           BorderSpacing.Right = 4
           BorderSpacing.Bottom = 4
           Caption = 'F'
+          ParentColor = False
         end
         object RBResamFIR: TRadioButton
           AnchorSideLeft.Control = GBResamp
@@ -1795,7 +1813,7 @@ object FrmMixer: TFrmMixer
           Left = 4
           Height = 17
           Top = 2
-          Width = 57
+          Width = 56
           BorderSpacing.Left = 4
           Caption = 'Atari ST'
           Checked = True
@@ -1807,7 +1825,7 @@ object FrmMixer: TFrmMixer
           AnchorSideLeft.Control = RBMCFrqST
           AnchorSideLeft.Side = asrBottom
           AnchorSideTop.Control = GBMCFrq
-          Left = 63
+          Left = 62
           Height = 21
           Top = 0
           Width = 62
@@ -1825,7 +1843,7 @@ object FrmMixer: TFrmMixer
           AnchorSideLeft.Side = asrBottom
           AnchorSideTop.Control = RBMCFrqST
           AnchorSideTop.Side = asrCenter
-          Left = 141
+          Left = 140
           Height = 17
           Top = 2
           Width = 60
@@ -1839,7 +1857,7 @@ object FrmMixer: TFrmMixer
           AnchorSideLeft.Side = asrBottom
           AnchorSideTop.Control = RBMCFrqOther
           AnchorSideTop.Side = asrCenter
-          Left = 201
+          Left = 200
           Height = 21
           Top = 0
           Width = 62
@@ -1876,7 +1894,7 @@ object FrmMixer: TFrmMixer
           Left = 4
           Height = 17
           Top = 0
-          Width = 30
+          Width = 29
           BorderSpacing.Left = 4
           BorderSpacing.Bottom = 4
           Caption = 'ST'
@@ -1886,10 +1904,10 @@ object FrmMixer: TFrmMixer
           AnchorSideLeft.Control = STRB
           AnchorSideLeft.Side = asrBottom
           AnchorSideTop.Control = GBSNDH
-          Left = 42
+          Left = 41
           Height = 17
           Top = 0
-          Width = 36
+          Width = 35
           BorderSpacing.Left = 8
           Caption = 'STe'
           Checked = True
@@ -1900,7 +1918,7 @@ object FrmMixer: TFrmMixer
           AnchorSideLeft.Control = STeRB
           AnchorSideLeft.Side = asrBottom
           AnchorSideTop.Control = GBSNDH
-          Left = 86
+          Left = 84
           Height = 17
           Hint = 'Force mono for sound chip channels'
           Top = 0
@@ -1916,7 +1934,7 @@ object FrmMixer: TFrmMixer
           AnchorSideLeft.Control = AtariYMMonoChk
           AnchorSideLeft.Side = asrBottom
           AnchorSideTop.Control = GBSNDH
-          Left = 160
+          Left = 158
           Height = 17
           Hint = 'Force mono mode for sound driver'
           Top = 0
@@ -1935,7 +1953,7 @@ object FrmMixer: TFrmMixer
       AutoSize = True
       Caption = 'Digital Sound'
       ClientHeight = 471
-      ClientWidth = 528
+      ClientWidth = 526
       ImageIndex = 1
       object SBStop: TSpeedButton
         AnchorSideLeft.Control = WOSheet
@@ -1943,7 +1961,7 @@ object FrmMixer: TFrmMixer
         AnchorSideTop.Control = WOSheet
         AnchorSideBottom.Control = WOSheet
         AnchorSideBottom.Side = asrBottom
-        Left = 184
+        Left = 183
         Height = 40
         Top = 423
         Width = 161
@@ -1999,6 +2017,7 @@ object FrmMixer: TFrmMixer
           AutoSize = False
           BorderSpacing.Left = 2
           Caption = 'Hz'
+          ParentColor = False
         end
         object Label23: TLabel
           AnchorSideLeft.Control = RBSR96k
@@ -2012,6 +2031,7 @@ object FrmMixer: TFrmMixer
           AutoSize = False
           BorderSpacing.Left = 2
           Caption = 'Hz'
+          ParentColor = False
         end
         object Label24: TLabel
           AnchorSideLeft.Control = RBSR48k
@@ -2025,6 +2045,7 @@ object FrmMixer: TFrmMixer
           AutoSize = False
           BorderSpacing.Left = 2
           Caption = 'Hz'
+          ParentColor = False
         end
         object Label25: TLabel
           AnchorSideLeft.Control = RBSR11k
@@ -2038,6 +2059,7 @@ object FrmMixer: TFrmMixer
           AutoSize = False
           BorderSpacing.Left = 2
           Caption = 'Hz'
+          ParentColor = False
         end
         object Label26: TLabel
           AnchorSideLeft.Control = RBSR22k
@@ -2051,6 +2073,7 @@ object FrmMixer: TFrmMixer
           AutoSize = False
           BorderSpacing.Left = 2
           Caption = 'Hz'
+          ParentColor = False
         end
         object Label27: TLabel
           AnchorSideLeft.Control = RBSR44k
@@ -2064,6 +2087,7 @@ object FrmMixer: TFrmMixer
           AutoSize = False
           BorderSpacing.Left = 2
           Caption = 'Hz'
+          ParentColor = False
         end
         object RBSR48k: TRadioButton
           AnchorSideLeft.Control = RBSR96k
@@ -2330,19 +2354,19 @@ object FrmMixer: TFrmMixer
         Left = 244
         Height = 151
         Top = 0
-        Width = 280
+        Width = 278
         Anchors = [akTop, akLeft, akRight, akBottom]
         BorderSpacing.Left = 8
         BorderSpacing.Right = 4
         Caption = 'Buffers'
         ClientHeight = 133
-        ClientWidth = 276
+        ClientWidth = 274
         TabOrder = 3
         object LBufLen: TLabel
           AnchorSideLeft.Control = LBufLenCap
           AnchorSideLeft.Side = asrBottom
           AnchorSideTop.Control = LBufLenCap
-          Left = 76
+          Left = 77
           Height = 13
           Top = 0
           Width = 36
@@ -2352,6 +2376,7 @@ object FrmMixer: TFrmMixer
           Caption = '726 ms'
           Font.Height = -11
           Font.Style = [fsBold]
+          ParentColor = False
           ParentFont = False
         end
         object LNumBuf: TLabel
@@ -2367,6 +2392,7 @@ object FrmMixer: TFrmMixer
           Caption = '3'
           Font.Height = -11
           Font.Style = [fsBold]
+          ParentColor = False
           ParentFont = False
         end
         object LTotLenCap: TLabel
@@ -2376,15 +2402,16 @@ object FrmMixer: TFrmMixer
           Left = 4
           Height = 13
           Top = 96
-          Width = 62
+          Width = 61
           BorderSpacing.Top = 2
           Caption = 'Total length'
+          ParentColor = False
         end
         object LTotLen: TLabel
           AnchorSideLeft.Control = LTotLenCap
           AnchorSideLeft.Side = asrBottom
           AnchorSideTop.Control = LTotLenCap
-          Left = 70
+          Left = 69
           Height = 13
           Top = 96
           Width = 42
@@ -2395,6 +2422,7 @@ object FrmMixer: TFrmMixer
           Caption = '2178 ms'
           Font.Height = -11
           Font.Style = [fsBold]
+          ParentColor = False
           ParentFont = False
         end
         object LBufLenCap: TLabel
@@ -2403,9 +2431,10 @@ object FrmMixer: TFrmMixer
           Left = 4
           Height = 13
           Top = 0
-          Width = 68
+          Width = 69
           BorderSpacing.Left = 4
           Caption = 'Buffer length'
+          ParentColor = False
         end
         object LNumBufCap: TLabel
           AnchorSideLeft.Control = LBufLenCap
@@ -2417,6 +2446,7 @@ object FrmMixer: TFrmMixer
           Width = 95
           BorderSpacing.Top = 2
           Caption = 'Number of buffers'
+          ParentColor = False
         end
         object TBBufLen: TTrackBar
           AnchorSideLeft.Control = GBBuffs
@@ -2428,7 +2458,7 @@ object FrmMixer: TFrmMixer
           Height = 33
           Hint = 'Length of one buffer'
           Top = 13
-          Width = 268
+          Width = 266
           Frequency = 100
           Max = 2000
           Min = 5
@@ -2451,7 +2481,7 @@ object FrmMixer: TFrmMixer
           Height = 33
           Hint = 'Number of buffers'
           Top = 61
-          Width = 268
+          Width = 266
           Min = 2
           OnChange = TBNumBufChange
           PageSize = 1
@@ -2471,14 +2501,14 @@ object FrmMixer: TFrmMixer
         Left = 139
         Height = 51
         Top = 153
-        Width = 385
+        Width = 383
         Anchors = [akTop, akLeft, akRight]
         AutoSize = True
         BorderSpacing.Left = 8
         BorderSpacing.Top = 2
         Caption = 'Device'
         ClientHeight = 33
-        ClientWidth = 381
+        ClientWidth = 379
         TabOrder = 4
         object cbWODevice: TComboBox
           AnchorSideLeft.Control = GBDevice
@@ -2486,7 +2516,7 @@ object FrmMixer: TFrmMixer
           Left = 8
           Height = 21
           Top = 4
-          Width = 363
+          Width = 361
           Anchors = [akTop, akLeft, akRight]
           BorderSpacing.Left = 8
           BorderSpacing.Top = 4
@@ -2498,12 +2528,42 @@ object FrmMixer: TFrmMixer
           OnChange = cbWODeviceChange
         end
       end
+      object GBAymid: TGroupBox
+        Left = 4
+        Height = 35
+        Top = 224
+        Width = 518
+        Anchors = [akTop]
+        AutoSize = True
+        Caption = 'AYMID'
+        ClientHeight = 17
+        ClientWidth = 514
+        TabOrder = 5
+        object CBAymidProtocol: TCheckBox
+          Left = 0
+          Height = 17
+          Top = 0
+          Width = 172
+          Caption = 'Use AYMID hardware protocol'
+          TabOrder = 0
+          OnChange = CBAymidProtocolChange
+        end
+        object CBAymidConsole: TCheckBox
+          Left = 382
+          Height = 17
+          Top = 0
+          Width = 132
+          Caption = 'Enable AYMID console'
+          TabOrder = 1
+          OnChange = CBAymidConsoleChange
+        end
+      end
     end
     object MOSheet: TTabSheet
       AutoSize = True
       Caption = 'MIDIOut'
       ClientHeight = 471
-      ClientWidth = 528
+      ClientWidth = 526
       ImageIndex = 4
       object GBMidiDevice: TGroupBox
         AnchorSideLeft.Control = MOSheet
@@ -2513,14 +2573,14 @@ object FrmMixer: TFrmMixer
         Left = 4
         Height = 51
         Top = 0
-        Width = 520
+        Width = 518
         Anchors = [akTop, akLeft, akRight]
         AutoSize = True
         BorderSpacing.Left = 4
         BorderSpacing.Right = 4
         Caption = 'Device'
         ClientHeight = 33
-        ClientWidth = 516
+        ClientWidth = 514
         TabOrder = 0
         object cbMODevice: TComboBox
           AnchorSideLeft.Control = GBMidiDevice
@@ -2530,7 +2590,7 @@ object FrmMixer: TFrmMixer
           Left = 8
           Height = 21
           Top = 4
-          Width = 500
+          Width = 498
           Anchors = [akTop, akLeft, akRight]
           BorderSpacing.Left = 8
           BorderSpacing.Top = 4
@@ -2565,7 +2625,7 @@ object FrmMixer: TFrmMixer
       AutoSize = True
       Caption = 'Global Volume Control'
       ClientHeight = 471
-      ClientWidth = 528
+      ClientWidth = 526
       ImageIndex = 3
       object LVolCtrl: TLabel
         AnchorSideLeft.Control = VolumeSheet
@@ -2577,6 +2637,7 @@ object FrmMixer: TFrmMixer
         BorderSpacing.Left = 8
         BorderSpacing.Top = 8
         Caption = 'Current volume control:'
+        ParentColor = False
       end
       object BVolCtrlSelect: TButton
         AnchorSideLeft.Control = EVolCtrl
@@ -2619,7 +2680,7 @@ object FrmMixer: TFrmMixer
         Left = 8
         Height = 24
         Top = 21
-        Width = 512
+        Width = 510
         Anchors = [akTop, akLeft, akRight]
         AutoSize = False
         BorderSpacing.Right = 8
@@ -2660,7 +2721,7 @@ object FrmMixer: TFrmMixer
       AutoSize = True
       Caption = 'BASS v2.4 (optional)'
       ClientHeight = 471
-      ClientWidth = 528
+      ClientWidth = 526
       ImageIndex = 2
       object GBBASSVis: TGroupBox
         AnchorSideLeft.Control = BASSSheet
@@ -2679,7 +2740,7 @@ object FrmMixer: TFrmMixer
         object FFTTyp: TLabel
           AnchorSideLeft.Control = LNumFFTk
           AnchorSideLeft.Side = asrBottom
-          Left = 113
+          Left = 112
           Height = 13
           Top = 0
           Width = 24
@@ -2689,6 +2750,7 @@ object FrmMixer: TFrmMixer
           Caption = '8192'
           Font.Height = -11
           Font.Style = [fsBold]
+          ParentColor = False
           ParentFont = False
         end
         object LNumFFTk: TLabel
@@ -2697,9 +2759,10 @@ object FrmMixer: TFrmMixer
           Left = 4
           Height = 13
           Top = 0
-          Width = 105
+          Width = 104
           BorderSpacing.Left = 4
           Caption = 'Number of FFT koef.'
+          ParentColor = False
         end
         object LLevMinMax: TLabel
           AnchorSideLeft.Control = CBDCBias
@@ -2712,6 +2775,7 @@ object FrmMixer: TFrmMixer
           Alignment = taRightJustify
           BorderSpacing.Top = 16
           Caption = 'Level Min/Max'
+          ParentColor = False
         end
         object aminmax: TLabel
           AnchorSideLeft.Control = LLevMinMax
@@ -2727,6 +2791,7 @@ object FrmMixer: TFrmMixer
           Caption = '0.003'
           Font.Height = -11
           Font.Style = [fsBold]
+          ParentColor = False
           ParentFont = False
         end
         object TBNumFFTk: TTrackBar
@@ -2806,7 +2871,7 @@ object FrmMixer: TFrmMixer
         Left = 208
         Height = 129
         Top = 0
-        Width = 312
+        Width = 310
         Anchors = [akTop, akLeft, akRight]
         AutoSize = True
         BorderSpacing.Left = 8
@@ -2814,7 +2879,7 @@ object FrmMixer: TFrmMixer
         BorderSpacing.Bottom = 8
         Caption = 'Connection parameters'
         ClientHeight = 111
-        ClientWidth = 308
+        ClientWidth = 306
         TabOrder = 1
         object CBNetAgent: TComboBox
           AnchorSideLeft.Control = LBASSUA
@@ -2825,7 +2890,7 @@ object FrmMixer: TFrmMixer
           Left = 8
           Height = 21
           Top = 13
-          Width = 292
+          Width = 290
           Anchors = [akTop, akLeft, akRight]
           BorderSpacing.Right = 8
           ItemHeight = 13
@@ -2847,10 +2912,11 @@ object FrmMixer: TFrmMixer
           Left = 8
           Height = 13
           Top = 0
-          Width = 261
+          Width = 262
           BorderSpacing.Left = 8
           BorderSpacing.Right = 8
           Caption = 'User-Agent (empty to fill all parameters from BASS):'
+          ParentColor = False
         end
         object CBProxy: TCheckBox
           AnchorSideLeft.Control = CBNetAgent
@@ -2879,6 +2945,7 @@ object FrmMixer: TFrmMixer
           BorderSpacing.Top = 2
           BorderSpacing.Right = 8
           Caption = 'user:pass@server:port (empty string for system settings):'
+          ParentColor = False
         end
         object EProxy: TEdit
           AnchorSideLeft.Control = LProxy
@@ -2889,7 +2956,7 @@ object FrmMixer: TFrmMixer
           Left = 8
           Height = 21
           Top = 82
-          Width = 292
+          Width = 290
           Anchors = [akTop, akLeft, akRight]
           BorderSpacing.Bottom = 8
           TabOrder = 2
