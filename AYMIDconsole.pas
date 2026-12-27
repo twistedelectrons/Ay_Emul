@@ -21,7 +21,7 @@ unit AYMIDconsole;
 interface
 
 uses
- Windows, Classes, SysUtils, sometypes;
+  Windows, Classes, SysUtils, sometypes;
 
 var
   hIn :     THandle;
@@ -39,7 +39,7 @@ procedure OutputAYMID(mask,msb:uint16; data:PArray0OfByte; length:integer);
 implementation
 
 uses
- crt, AY;
+  crt, AY;
 
 
 procedure Color(code: byte);
@@ -199,140 +199,140 @@ end;
 
 procedure OutputAYRegister;
 begin
- // 16 Reg Debugger
- WriteLn(IntToHex(SoundChip[0].RegisterAY.Index[0]) + ' ' + 
-        IntToHex(SoundChip[0].RegisterAY.Index[1]) + ' ' +
-        IntToHex(SoundChip[0].RegisterAY.Index[2]) + ' ' +
-        IntToHex(SoundChip[0].RegisterAY.Index[3]) + ' ' +
-        IntToHex(SoundChip[0].RegisterAY.Index[4]) + ' ' +
-        IntToHex(SoundChip[0].RegisterAY.Index[5]) + ' ' +
-        IntToHex(SoundChip[0].RegisterAY.Index[6]) + ' ' +
-        IntToHex(SoundChip[0].RegisterAY.Index[7]) + ' ' +
-        IntToHex(SoundChip[0].RegisterAY.Index[8]) + ' ' +
-        IntToHex(SoundChip[0].RegisterAY.Index[9]) + ' ' +
-        IntToHex(SoundChip[0].RegisterAY.Index[10]) + ' ' +
-        IntToHex(SoundChip[0].RegisterAY.Index[11]) + ' ' +
-        IntToHex(SoundChip[0].RegisterAY.Index[12]) + ' ' +
-        IntToHex(SoundChip[0].RegisterAY.Index[13]) + ' ' +
-        IntToHex(SoundChip[0].RegisterAY.Index[14]) + ' ' +
-        IntToHex(SoundChip[0].RegisterAY.Index[15]));
+  // 16 Reg Debugger
+  WriteLn(IntToHex(SoundChip[0].RegisterAY.Index[0]) + ' ' + 
+          IntToHex(SoundChip[0].RegisterAY.Index[1]) + ' ' +
+          IntToHex(SoundChip[0].RegisterAY.Index[2]) + ' ' +
+          IntToHex(SoundChip[0].RegisterAY.Index[3]) + ' ' +
+          IntToHex(SoundChip[0].RegisterAY.Index[4]) + ' ' +
+          IntToHex(SoundChip[0].RegisterAY.Index[5]) + ' ' +
+          IntToHex(SoundChip[0].RegisterAY.Index[6]) + ' ' +
+          IntToHex(SoundChip[0].RegisterAY.Index[7]) + ' ' +
+          IntToHex(SoundChip[0].RegisterAY.Index[8]) + ' ' +
+          IntToHex(SoundChip[0].RegisterAY.Index[9]) + ' ' +
+          IntToHex(SoundChip[0].RegisterAY.Index[10]) + ' ' +
+          IntToHex(SoundChip[0].RegisterAY.Index[11]) + ' ' +
+          IntToHex(SoundChip[0].RegisterAY.Index[12]) + ' ' +
+          IntToHex(SoundChip[0].RegisterAY.Index[13]) + ' ' +
+          IntToHex(SoundChip[0].RegisterAY.Index[14]) + ' ' +
+          IntToHex(SoundChip[0].RegisterAY.Index[15]));
 end;
 
 procedure OutputAYMID(mask,msb:uint16; data:PArray0OfByte; length:integer);
 begin
-    // RAW OUTPUT:
-    {Write('  ' +
-    IntToStr(mask and $01) +
-    IntToStr((mask and $02) shr 1) +
-    IntToStr((mask and $04) shr 2) +
-    IntToStr((mask and $08) shr 3) +
-    IntToStr((mask and $10) shr 4) +
-    IntToStr((mask and $20) shr 5) +
-    IntToStr((mask and $40) shr 6) + ' ' +
-    IntToStr((mask and $80) shr 7) +
-    IntToStr((mask and $100) shr 8) +
-    IntToStr((mask and $200) shr 9) +
-    IntToStr((mask and $400) shr 10) +
-    IntToStr((mask and $800) shr 11) +
-    IntToStr((mask and $1000) shr 12) +
-    IntToStr((mask and $2000) shr 13) + ' ' +
-    IntToStr(msb and $01) +
-    IntToStr((msb and $02) shr 1) +
-    IntToStr((msb and $04) shr 2) +
-    IntToStr((msb and $08) shr 3) +
-    IntToStr((msb and $10) shr 4) +
-    IntToStr((msb and $20) shr 5) +
-    IntToStr((msb and $40) shr 6) + ' ' +
-    IntToStr((msb and $80) shr 7) +
-    IntToStr((msb and $100) shr 8) +
-    IntToStr((msb and $200) shr 9) +
-    IntToStr((msb and $400) shr 10) +
-    IntToStr((msb and $800) shr 11) +
-    IntToStr((msb and $1000) shr 12) +
-    IntToStr((msb and $2000) shr 13) + '   ');}
+  // RAW OUTPUT:
+  {Write('  ' +
+  IntToStr(mask and $01) +
+  IntToStr((mask and $02) shr 1) +
+  IntToStr((mask and $04) shr 2) +
+  IntToStr((mask and $08) shr 3) +
+  IntToStr((mask and $10) shr 4) +
+  IntToStr((mask and $20) shr 5) +
+  IntToStr((mask and $40) shr 6) + ' ' +
+  IntToStr((mask and $80) shr 7) +
+  IntToStr((mask and $100) shr 8) +
+  IntToStr((mask and $200) shr 9) +
+  IntToStr((mask and $400) shr 10) +
+  IntToStr((mask and $800) shr 11) +
+  IntToStr((mask and $1000) shr 12) +
+  IntToStr((mask and $2000) shr 13) + ' ' +
+  IntToStr(msb and $01) +
+  IntToStr((msb and $02) shr 1) +
+  IntToStr((msb and $04) shr 2) +
+  IntToStr((msb and $08) shr 3) +
+  IntToStr((msb and $10) shr 4) +
+  IntToStr((msb and $20) shr 5) +
+  IntToStr((msb and $40) shr 6) + ' ' +
+  IntToStr((msb and $80) shr 7) +
+  IntToStr((msb and $100) shr 8) +
+  IntToStr((msb and $200) shr 9) +
+  IntToStr((msb and $400) shr 10) +
+  IntToStr((msb and $800) shr 11) +
+  IntToStr((msb and $1000) shr 12) +
+  IntToStr((msb and $2000) shr 13) + '   ');}
 
-    Write('  ');
+  Write('  ');
 
-    if (msb and $01) <> 0 then WhiteColor;
-    Write(IntToStr(mask and $01));
-    RestoreColor;
+  if (msb and $01) <> 0 then WhiteColor;
+  Write(IntToStr(mask and $01));
+  RestoreColor;
 
-    if (msb and $02) <> 0 then WhiteColor;
-    Write(IntToStr((mask and $02) shr 1));
-    RestoreColor;
+  if (msb and $02) <> 0 then WhiteColor;
+  Write(IntToStr((mask and $02) shr 1));
+  RestoreColor;
 
-    if (msb and $04) <> 0 then WhiteColor;
-    Write(IntToStr((mask and $04) shr 2));
-    RestoreColor;
+  if (msb and $04) <> 0 then WhiteColor;
+  Write(IntToStr((mask and $04) shr 2));
+  RestoreColor;
 
-    if (msb and $08) <> 0 then WhiteColor;
-    Write(IntToStr((mask and $08) shr 3));
-    RestoreColor;
+  if (msb and $08) <> 0 then WhiteColor;
+  Write(IntToStr((mask and $08) shr 3));
+  RestoreColor;
 
-    if (msb and $10) <> 0 then WhiteColor;
-    Write(IntToStr((mask and $10) shr 4));
-    RestoreColor;
+  if (msb and $10) <> 0 then WhiteColor;
+  Write(IntToStr((mask and $10) shr 4));
+  RestoreColor;
 
-    if (msb and $20) <> 0 then WhiteColor;
-    Write(IntToStr((mask and $20) shr 5));
-    RestoreColor;
+  if (msb and $20) <> 0 then WhiteColor;
+  Write(IntToStr((mask and $20) shr 5));
+  RestoreColor;
 
-    if (msb and $40) <> 0 then WhiteColor;
-    Write(IntToStr((mask and $40) shr 6));
-    RestoreColor;
+  if (msb and $40) <> 0 then WhiteColor;
+  Write(IntToStr((mask and $40) shr 6));
+  RestoreColor;
 
-    Write('  ');
+  Write('  ');
 
-    if (msb and $80) <> 0 then WhiteColor;
-    Write(IntToStr((mask and $80) shr 7));
-    RestoreColor;
+  if (msb and $80) <> 0 then WhiteColor;
+  Write(IntToStr((mask and $80) shr 7));
+  RestoreColor;
 
-    if (msb and $100) <> 0 then WhiteColor;
-    Write(IntToStr((mask and $100) shr 8));
-    RestoreColor;
+  if (msb and $100) <> 0 then WhiteColor;
+  Write(IntToStr((mask and $100) shr 8));
+  RestoreColor;
 
-    if (msb and $200) <> 0 then WhiteColor;
-    Write(IntToStr((mask and $200) shr 9));
-    RestoreColor;
+  if (msb and $200) <> 0 then WhiteColor;
+  Write(IntToStr((mask and $200) shr 9));
+  RestoreColor;
 
-    if (msb and $400) <> 0 then WhiteColor;
-    Write(IntToStr((mask and $400) shr 10));
-    RestoreColor;
+  if (msb and $400) <> 0 then WhiteColor;
+  Write(IntToStr((mask and $400) shr 10));
+  RestoreColor;
 
-    if (msb and $800) <> 0 then WhiteColor;
-    Write(IntToStr((mask and $800) shr 11));
-    RestoreColor;
+  if (msb and $800) <> 0 then WhiteColor;
+  Write(IntToStr((mask and $800) shr 11));
+  RestoreColor;
 
-    if (msb and $1000) <> 0 then WhiteColor;
-    Write(IntToStr((mask and $1000) shr 12));
-    RestoreColor;
+  if (msb and $1000) <> 0 then WhiteColor;
+  Write(IntToStr((mask and $1000) shr 12));
+  RestoreColor;
 
-    if (msb and $2000) <> 0 then WhiteColor;
-    Write(IntToStr((mask and $2000) shr 13));
-    RestoreColor;
+  if (msb and $2000) <> 0 then WhiteColor;
+  Write(IntToStr((mask and $2000) shr 13));
+  RestoreColor;
 
-    Write('        ');
+  Write('        ');
 
-    GreenColor;
+  GreenColor;
 
-    if length > 0 then Write(IntToHex(data[6]) + ' ');
-    if length > 1 then Write(IntToHex(data[7]) + ' ');
-    if length > 2 then Write(IntToHex(data[8]) + ' ');
-    if length > 3 then Write(IntToHex(data[9]) + ' ');
-    if length > 4 then Write(IntToHex(data[10]) + ' ');
-    if length > 5 then Write(IntToHex(data[11]) + ' ');
-    if length > 6 then Write(IntToHex(data[12]) + ' ');
-    if length > 7 then Write(IntToHex(data[13]) + ' ');
-    if length > 8 then Write(IntToHex(data[14]) + ' ');
-    if length > 9 then Write(IntToHex(data[15]) + ' ');
-    if length > 10 then Write(IntToHex(data[16]) + ' ');
-    if length > 11 then Write(IntToHex(data[17]) + ' ');
-    if length > 12 then Write(IntToHex(data[18]) + ' ');
-    if length > 13 then Write(IntToHex(data[19]));
+  if length > 0 then Write(IntToHex(data[6]) + ' ');
+  if length > 1 then Write(IntToHex(data[7]) + ' ');
+  if length > 2 then Write(IntToHex(data[8]) + ' ');
+  if length > 3 then Write(IntToHex(data[9]) + ' ');
+  if length > 4 then Write(IntToHex(data[10]) + ' ');
+  if length > 5 then Write(IntToHex(data[11]) + ' ');
+  if length > 6 then Write(IntToHex(data[12]) + ' ');
+  if length > 7 then Write(IntToHex(data[13]) + ' ');
+  if length > 8 then Write(IntToHex(data[14]) + ' ');
+  if length > 9 then Write(IntToHex(data[15]) + ' ');
+  if length > 10 then Write(IntToHex(data[16]) + ' ');
+  if length > 11 then Write(IntToHex(data[17]) + ' ');
+  if length > 12 then Write(IntToHex(data[18]) + ' ');
+  if length > 13 then Write(IntToHex(data[19]));
 
-    RestoreColor;
+  RestoreColor;
 
-    Write(#13#10);
+  Write(#13#10);
 
 end;
 
