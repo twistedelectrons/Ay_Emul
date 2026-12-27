@@ -12,8 +12,6 @@ object FrmMixer: TFrmMixer
   OnCreate = FormCreate
   OnHide = FormHide
   OnShow = FormShow
-  Position = poScreenCenter
-  LCLVersion = '3.8.0.0'
   object MixerTabSheet: TPageControl
     AnchorSideLeft.Control = Owner
     AnchorSideTop.Control = Owner
